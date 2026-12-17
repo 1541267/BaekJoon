@@ -26,34 +26,35 @@ import java.io.OutputStreamWriter;
 import java.util.Arrays;
 
 public class FindAlphabet {
-	public static void main(String[] args) throws Exception {
-		BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
-		BufferedWriter bw = new BufferedWriter(new OutputStreamWriter(System.out));
 
-		String str = br.readLine();
+  public static void main(String[] args) throws Exception {
+    BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
+    BufferedWriter bw = new BufferedWriter(new OutputStreamWriter(System.out));
 
-		int[] checkingList = new int[26];
+    String str = br.readLine();
 
-		Arrays.fill(checkingList, -1);
+    int[] checkingList = new int[26];
 
-		for(int i = 0; i < str.length(); i++) {
+    Arrays.fill(checkingList, -1);
 
-			int index = (int)str.charAt(i) - 97;
+    for (int i = 0; i < str.length(); i++) {
 
-			if(checkingList[index] == -1) {
-				checkingList[index] = i;
-			}
+      int index = (int) str.charAt(i) - 97;
 
-		}
-		for (int i = 0; i < checkingList.length; i++) {
-			bw.write(String.valueOf(checkingList[i]));
-			if(i != checkingList.length - 1) {
-				bw.write(" ");
-			}
-		}
-		bw.flush();
-		bw.close();
-		br.close();
+      if (checkingList[index] == -1) {
+        checkingList[index] = i;
+      }
 
-	}
+    }
+    for (int i = 0; i < checkingList.length; i++) {
+      bw.write(String.valueOf(checkingList[i]));
+      if (i != checkingList.length - 1) {
+        bw.write(" ");
+      }
+    }
+
+    bw.flush();
+    bw.close();
+    br.close();
+  }
 }
