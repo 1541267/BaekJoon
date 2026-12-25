@@ -35,7 +35,7 @@ https://acmicpc.net/problem/11651
 */
 
 // 두 번째 시도, 메모리	26112kb	시간 308ms
-public class CoordinateSort2 {
+public class CoordinateSort_2 {
 
   private static final DataInputStream inputStream = new DataInputStream(System.in);
   private static final byte[] byteBuffer = new byte[1 << 16];
@@ -118,7 +118,7 @@ public class CoordinateSort2 {
 }
 
 // 첫 시도, 메모리 30192kb 시간 451ms
-// public class CoordinateSort2 {
+// public class CoordinateSort_2 {
 //
 //   private static final DataInputStream inputStream = new DataInputStream(System.in);
 //   private static final byte[] byteBuffer = new byte[1 << 16];
